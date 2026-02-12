@@ -1,0 +1,82 @@
+/* --- STILE GENERALE (Layout simile allo screenshot) --- */
+body { font-family: -apple-system, sans-serif; color: #212529; margin: 0; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 15px; }
+.main-layout { display: flex; gap: 40px; }
+.col-main { width: 70%; }
+.sidebar { width: 30%; }
+.p-4 { background: #f8f9fa; padding: 1.5rem; border-radius: 4px; margin-bottom: 1rem; }
+.jumbotron { background: #f8f9fa; padding: 4rem 2rem; border-radius: 5px; margin: 2rem 0; }
+footer { text-align: center; padding: 3rem 0; background: #fafafa; border-top: 1px solid #eee; margin-top: 3rem; }
+
+/* --- ESERCIZI --- */
+
+/* 1. h1 nel jumbotron */
+.jumbotron h1 { font-family: Georgia, serif; font-size: 3.5rem; font-style: italic; }
+
+/* 2. Tutti i figli della navbar */
+.nav { display: flex; border-bottom: 1px solid #eee; margin-bottom: 20px; }
+.nav > * { padding: 10px; text-decoration: none; color: #6c757d; }
+
+/* 3. Link "Continua a leggere" del jumbotron */
+.jumbotron a { font-weight: bold; color: #007bff; text-decoration: none; }
+
+/* 4. Il primo blog post */
+.blog-post:first-of-type { border-left: 5px solid #007bff; padding-left: 15px; }
+
+/* 5. hr del primo blog post rosso */
+.blog-post:first-of-type hr { border: 0; border-top: 2px solid red; margin: 20px 0; }
+
+/* 6. Link pari della navbar */
+.nav a:nth-child(even) { background-color: #f8f9fa; }
+
+/* 7. Tutti i li della prima "ordered-list" (Archivio) */
+aside .p-4:nth-child(2) ol li { color: #007bff; margin-bottom: 5px; }
+
+/* 8. Autore del secondo blog post */
+.blog-post:nth-of-type(2) .blog-post-meta a { color: orange; font-weight: bold; }
+
+/* 9. Secondo li della lista del terzo blog post */
+.blog-post:nth-of-type(3) li:nth-child(2) { background-color: yellow; }
+
+/* --- SEZIONE PAGINAZIONE (Modifica Foto) --- */
+
+/* Allineamento pulsanti */
+.pagination {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Stile base pulsanti */
+.pagination a {
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    display: inline-block;
+}
+
+/* Pulsante "Vecchi" - Blu con bordo */
+.pagination a:first-child {
+    border: 1px solid #007bff;
+    color: #007bff;
+}
+
+/* 11. Bottone "Nuovi" - Grigio come in foto */
+.btn-nuovi {
+    border: 1px solid #6c757d;
+    color: #6c757d;
+}
+
+/* --- FOOTER --- */
+
+/* 10. Link "Torna su" nell'angolo in basso a destra */
+.back-to-top {
+    float: right;
+    margin-right: 20px;
+    text-decoration: none;
+    color: #007bff;
+}
+
+/* 12. Secondo link del footer (Privacy) */
+footer a:nth-of-type(2) { color: green; }
